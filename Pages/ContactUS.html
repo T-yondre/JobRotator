@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact us</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="Stylesheet" href="../Css/ContactUs.css">
+</head>
+
+<body>
+    <section class="top">
+        <div class="logo">
+            <h2>JOB ROTATOR</h2>
+        </div>
+        <div class="menu-bar">
+            <nav>
+                <a href="../index.html">
+                    <img src="../Images/home.png" width="16px" height="16px">
+                    HOME</a>
+                <a href="#job">
+                    <img src="../Images/need.png" width="16px" height="16px" id="job">
+                    JOBS</a>
+                <a href="#employers">
+                    <img src="../Images/employed.png" width="16px" height="16px" id="employers">
+                    EMPLOYERS</a>
+                <a href="#aboutUs">
+                    <img src="../Images/information-button.png" width="16px" height="16px" id="aboutUs">
+                    ABOUT US</a>
+                <a href="#">
+                    <img src="../Images/contact-us.png" width="16px" height="16px">
+                    CONTACT US</a>
+            </nav>
+        </div>
+        <div class="login">
+            <a href="#" class="loginlink">
+                <img src="../Images/login.png" width="16px" height="16px" class="loginIcon">
+                LOGIN/SIGN UP</a>
+        </div>
+    </section>
+
+    <div class="background">
+
+    <div class="container">
+        <!--Left side -->
+        <div class="contact-info">
+            <h1 class="contactUS">Contact Us</h1>
+            <h2 class="inTouch">Get in Touch</h2>
+            <P class="details">We'd love to hear from you! Send us a message.</P>
+
+            <div class="contact-box">
+                <h4>
+                    <img src="../Images/telephone.png" alt="phone contact" class="contact-icon" width="14" height="14">
+                    Phone number</h4>
+                <p>XXX-XXX-XXXX</p>
+            </div>
+
+        <div class="contact-details">
+            <div class="contact-box">
+                <h4>
+                    <img src="../Images/email.png" alt="phone contact" class="contact-icon" width="14" height="14">
+                    Email Address</h4>
+                <p>info@company.com</p>
+            </div>
+
+            <div class="contact-box">
+                <h4>
+                    <img src="../Images/location.png" alt="phone contact" class="contact-icon" width="14" height="14">
+                    Location</h4>
+                <p>location information coming soon</p>
+            </div>
+
+            Connecting Talents with Opportunity. Follow us @jobrotator
+
+            <div class="connect">
+                <h3>Stay connected with us</h3>
+                <div class="connect-img">
+                    <img src="../Images/facebook.png" alt="facebook" width="16px" height="16px">
+                    <img src="../Images/instagram.png" alt="facebook" width="16px" height="16px">
+                    <img src="../Images/linkedin.png" alt="facebook" width="16px" height="16px">
+                    <img src="../Images/twitter.png" alt="facebook" width="16px" height="16px">
+                </div>
+            </div>
+            </div>
+        </div>
+
+        <!--Right side-->
+        <div class="contact-form">
+            <h2>Send Us a Message </h2>
+
+            <form id="Contactform" novalidate>
+                <label>First Name:<span class="required">*</span></label>
+                <input type="text" placeholder="First name" id="fname" name="firstname" required>
+
+                <label>Last Name: <span class="required">*</span></label>
+                <input type="text" placeholder="Last name" id="lname" name="lastname" required> 
+
+                <label>Email Adress: <span class="required">*</span></label>
+                <input type="email" placeholder="Enter your email" id="email" name="email" required>
+
+                <label>Message<span class="required">*</span></label>
+                <textarea id="message" name="message" placeholder="Write your message here" required></textarea>
+
+                <button type="submit">Send Message <img src="../Images/send-data.png" alt="message sent img" class="send-img"></button>
+            </form>
+        </div>
+    </div>
+    </div>
+    <div class="popup" id="popUp-message">
+        <div class="display">
+            <div class="popup-icon">
+            </div>
+
+            <h2>Message Sent!</h2>
+
+            <p> Thank you for contacting Job Rotator. 
+                Your message has been submitted sucessfully. 
+                We'll be in touch soon. 
+            </p>
+            <button type="button" onclick="closePopup()">
+                Continue Browsing
+            </button>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="details_footer">
+                <h2>JOB ROTATOR</h2>
+                <p>Connecting Talaent with Opportunity.</p>
+
+                <div class="social_footer">
+                    <a href="">Facebook</a>
+                    <a href="">Instagram</a>
+                    <a href="">LinkedIn</a>
+                    <a href="">X</a>
+                </div>
+            </div>
+
+            <div class="link_footer">
+                <h3>Quick Link</h3>
+                <a href="../index.html">Home</a>
+                <a href="#">Jobs</a>
+                <a href="#">Employer</a>
+                <a href="#">About Us</a>
+                <a href="#">Contact Us</a>
+            </div>
+            <div class="footer-contact">
+                <h3>Contact Us</h3>
+                <p>Email: info@company.com</p>
+                <p>Have questions? Get in touch wiht us.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Job Rotator. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="../JavaScript/ContactUs.js"></script>
+    
+</body>
+</html>
